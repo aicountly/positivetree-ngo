@@ -45,7 +45,7 @@ CORS_ORIGIN=http://localhost:5173
 
 1. Deploy via rsync — CI runs `npm run copy:api` so `public_html/api/vendor/` is included
 2. On the server, create `public_html/api/.env` from `api/.env.example`
-3. Set `CORS_ORIGIN` to your live site origin (e.g. `https://aicountly.co.in`)
+3. Set `CORS_ORIGIN` to your live site origin (e.g. `https://positivetree.sispl.org`)
 4. Ensure `public_html/api/data/` is writable by PHP:
    ```bash
    mkdir -p public_html/api/data
