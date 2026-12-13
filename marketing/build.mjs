@@ -100,7 +100,9 @@ function copyMarketingScripts() {
 function writeOutput(relativePath, html) {
   const fullPath = join(outRoot, relativePath);
   mkdirSync(dirname(fullPath), { recursive: true });
-  writeFileSync(fullPath, html, 'utf8');
+  const pagePath = relativePath.replace(/index\.html$/, '');
+  const canonicalUrl = new URL(pagePath, 'https://positivetree.sispl.org/').href;
+  writeFileSync(fullPath, html.replace('{{canonicalUrl}}', canonicalUrl), 'utf8');
   console.log(`  wrote ${relativePath}`);
 }
 

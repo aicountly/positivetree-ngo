@@ -11,7 +11,7 @@ return [
         ],
         'phone' => '+91 6384184900',
         'email' => 'info@positivetree.ngo',
-        'website' => 'https://positivetree.ngo',
+        'website' => 'https://positivetree.sispl.org',
         'logo_filename' => 'logo.png',
     ],
     'receipt' => [
